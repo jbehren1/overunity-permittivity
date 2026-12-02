@@ -1,0 +1,26 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Hi there! This is jbehren1, working on https://github.com/jbehren1/overunity-permittivity/
+
+As of December 02, 2026: 
+- - I have not been arrested, detained, or coerced into signing this message.
+- - My devices, servers, and private keys have not been seized or compromised.
+- - I have not received any secret warrants, subpoenas, or gag orders.
+
+Still free and tinkering.
+
+ Latest project hash is f4fd8b0d79476cb4d6105635cbfa84cb934d64fa65a0800e251d5bfd44fb83fe
+ Latest bitcoin block mined: 978,503 https://www.bitcoin.com/explorer/btc/block/000000000000000000011ef59c708c333929817eabb5b92ddb3536dea2713db6/
+
+Current status is: 
+- - Just getting started.
+- - No code, diagrams, schematics. Sorry.
+-----BEGIN PGP SIGNATURE-----
+
+iJEEARYKADkWIQQjGyLPo9+vv0uEiNU+66L3lIyplAUCaxBjkhsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwyLDEACgkQPuui95SMqZQySwEAz0XJOU0+MxGSeJDKSA5D
+WIAul7JFdjyIlVq8QF8WF/sBAN9d0/sUpMNF59GlPvVZIZRz35ANJpskP3MCCdTO
+pzgI
+=GQby
+-----END PGP SIGNATURE-----
